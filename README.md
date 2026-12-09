@@ -45,6 +45,10 @@ To put a hotbar slot on a single key, use Valheim's own Controls menu, which has
 
 Shortcuts still fire when you hold modifiers they don't include, so they work while you sprint. Valheim's own keys ignore modifiers entirely, though, so a shortcut shares its key with any game binding on the same key: `Alt + 1` also uses hotbar slot 1. Left Shift and Left Ctrl are risky modifiers for hotbar shortcuts, because the game uses them to sprint and crouch: a `Left Shift + 1` shortcut fires every time you press 1 while sprinting. Alt, Right Shift, and Right Ctrl are free. Left and right modifiers are separate keys, as they are in the game. The BepInEx log warns when a shortcut shares a key with one of the game's.
 
+## AI Disclosure
+
+Most of this mod's code was written by AI coding assistants: Claude (through Claude Code), and earlier Gemini and Google Antigravity. I lead the work: I design the features, direct the changes, review every change and test each release in-game before it ships. This README and the mod page text are also drafted with AI, and edited by me. The full source and its development history are on [GitHub](https://github.com/malafein/ValheimHotKeys).
+
 ## Changelog
 
 See [CHANGELOG.md](CHANGELOG.md).
