@@ -296,7 +296,6 @@ namespace ValheimHotKeys
             
             GUI.enabled = !isWaiting;
             string shortcutText = isWaiting ? "Press any key..." : Keybinds.Format(binding.Shortcut);
-            if (!isWaiting && binding.Shortcut.MainKey == KeyCode.None) shortcutText = "Click to bind";
 
             if (GUILayout.Button(shortcutText, GUILayout.Width(150)))
             {
