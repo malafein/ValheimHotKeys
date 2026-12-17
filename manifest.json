@@ -4,6 +4,6 @@
     "website_url": "https://github.com/malafein/ValheimHotKeys",
     "description": "Configurable hotkeys for various Valheim actions.",
     "dependencies": [
-        "denikson-BepInExPack_Valheim-5.4.2350"
+        "denikson-BepInExPack_Valheim-5.4.2360"
     ]
 }
