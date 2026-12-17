@@ -302,6 +302,10 @@ namespace ValheimHotKeys
             {
                 _waitingEntry = entry;
                 _activationFrame = Time.frameCount;
+
+                // Clicking a button doesn't take focus from a text field, so a name field
+                // typed into just before would otherwise receive the key being bound.
+                GUIUtility.keyboardControl = 0;
             }
             GUI.enabled = true;
 
