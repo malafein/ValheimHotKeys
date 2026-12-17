@@ -12,6 +12,7 @@ A Valheim mod to add configurable hotkeys for various actions.
     - **Partial Matching**: "Arrow" will match "Fire Arrow", "Wood Arrow", etc.
     - **Item Cycling**: Press the hotkey multiple times to cycle through all items in your inventory that match the search name.
     - Bindings fire while you are moving, so you can drink or swap ammo on the run.
+    - **As many as you need**: there are eight to start with, and a configuration manager's **Add item binding** and **Remove** buttons add more or take out ones you don't use.
 
 ## Installation
 
@@ -28,16 +29,18 @@ A Valheim mod to add configurable hotkeys for various actions.
 ### Manual Installation
 1. Install [BepInExPack Valheim](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/).
 2. Download the latest release of ValheimHotKeys from [GitHub](https://github.com/malafein/ValheimHotKeys/releases).
-3. Extract the `ValheimHotKeys.dll` file into your `<Valheim Install Folder>\BepInEx\plugins` directory.
+3. Extract the contents of the zip's `plugins` folder (`ValheimHotKeys.dll`) into your `<Valheim Install Folder>\BepInEx\plugins` directory.
 
 > **Compatibility**: tested with Valheim 1.0.
 
 ## Configuration
 
 The `com.malafein.valheimhotkeys.cfg` file will be generated in your `BepInEx/config` folder after the first run.  
-There you can set the HUD toggle key, the repair hammer key, the hotbar shortcuts, and the eight custom item bindings.
+There you can set the HUD toggle key, the repair hammer key, the hotbar shortcuts, and the custom item bindings.
 
 **Recommendation**: Use a configuration manager like [shudnal's Configuration Manager](https://github.com/shudnal/ConfigurationManager) to easily edit bindings and settings in-game.
+
+Custom item bindings are added and removed with the **Add item binding** and **Remove** buttons under the bindings in the configuration manager. Remove moves the bindings after it up, so they stay numbered without gaps. The last binding can't be removed, only cleared. Without a configuration manager that shows these buttons, add a binding by adding an `Item 9 = ` line (with the next free number) under `[Custom Item Bindings]` in the config file while the game is closed. If you delete every item binding line from the file, the eight defaults come back on the next start.
 
 Mouse buttons may be bound, but only `Mouse0` through `Mouse4`, the buttons Valheim's input system supports.
 

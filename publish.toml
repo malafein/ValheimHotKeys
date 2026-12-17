@@ -1,0 +1,15 @@
+# Where publish.sh publishes this mod (see tools/publish.py).
+
+[github]
+repo = "malafein/ValheimHotKeys"
+
+[thunderstore]
+namespace = "malafein"
+
+[thunderstore.categories]
+valheim = ["client-side", "utility", "ai-generated"]
+
+[nexus]
+game = "valheim"
+mod = 3218
+display_name = "ValheimHotKeys"
